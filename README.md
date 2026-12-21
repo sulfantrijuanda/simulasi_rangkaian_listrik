@@ -1,1 +1,0 @@
-# simulasi_rangkaian_listrik
